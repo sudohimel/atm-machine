@@ -1,0 +1,36 @@
+# Data directories - do not commit user data
+data/accounts/*.dat
+data/transactions/*.log
+data/pending/*.req
+data/pending/*_notifications.log
+
+# Configuration files with sensitive data (if any)
+# config/*.local
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Build outputs
+build/
+dist/
